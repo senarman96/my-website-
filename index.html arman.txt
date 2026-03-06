@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forensic Toxicology</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f9;
+}
+
+header{
+background:#1e3a5f;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#0f172a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:40px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+color:#1e3a5f;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Forensic Toxicology</h1>
+<p>Study of Drugs, Poisons and Chemicals in Criminal Investigation</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#types">Types</a>
+<a href="#instruments">Instruments</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="container">
+<h2>Introduction</h2>
+
+<div class="card">
+<p>
+Forensic Toxicology is the scientific study of toxins, drugs, alcohol, and poisons 
+in biological samples such as blood, urine, and tissues. It plays a crucial role 
+in criminal investigations, postmortem examinations, and legal proceedings.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Forensic Toxicology</h2>
+
+<div class="card">
+<p>
+Forensic toxicology combines chemistry, biology, pharmacology, and medicine 
+to identify toxic substances in the human body. It helps determine whether 
+drugs or poisons contributed to death, accidents, or criminal activities.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="types">
+<div class="container">
+<h2>Types of Forensic Toxicology</h2>
+
+<div class="card">
+<h3>Postmortem Toxicology</h3>
+<p>Analysis of drugs and poisons in the body after death.</p>
+</div>
+
+<div class="card">
+<h3>Human Performance Toxicology</h3>
+<p>Studies the effects of drugs and alcohol on human behavior and performance.</p>
+</div>
+
+<div class="card">
+<h3>Forensic Drug Testing</h3>
+<p>Detection of illegal drugs in biological samples for legal investigations.</p>
+</div>
+
+</div>
+</section>
+
+<section id="instruments">
+<div class="container">
+<h2>Instruments Used</h2>
+
+<div class="card">
+<ul>
+<li>Gas Chromatography – Mass Spectrometry (GC-MS)</li>
+<li>High Performance Liquid Chromatography (HPLC)</li>
+<li>Spectrophotometer</li>
+<li>Thin Layer Chromatography (TLC)</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Contact</h2>
+
+<div class="card">
+<p>Email: forensictoxicology@example.com</p>
+<p>Department of Forensic Science</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Forensic Toxicology Website</p>
+</footer>
+
+</body>
+</html>
